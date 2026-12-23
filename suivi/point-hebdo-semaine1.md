@@ -22,6 +22,7 @@ Semaine n° 1
 - [x] Partager le dépôt distant avec Maïwen et Athéna
 - [x] Script d'import des données (brutes)
 - [x] Création du point hebdo n°1 WIP (Work In Progress)
+- [ ] Créer le fichier du log de nettoyage
 
 ## Backlog
 - [ ] Mettre à jour le README
