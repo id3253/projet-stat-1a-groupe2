@@ -12,6 +12,7 @@ Semaine n° 1
 
 ### Maïwen 
 
+- [ ] Etudier le questionnaire et sélectionner les questions qui semblent intéressantes. 
 
 ### Athéna 
 
