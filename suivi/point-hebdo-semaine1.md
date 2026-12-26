@@ -17,6 +17,7 @@ Semaine n° 1
 ### Athéna 
 
 - [ ] Compléter le point hebdo n°1 WIP (Work In Progress)
+- rediger cdc
 
 ### Justine 
 - [x] Créer le dépôt distant sur GitHub (fait en TP)
